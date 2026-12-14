@@ -1,0 +1,157 @@
+/**
+ * Multilingual Translation Dictionary
+ * Supports English, Hindi, Telugu, Tamil, and Marathi.
+ */
+window.I18N = {
+  currentLang: 'en',
+  
+  translations: {
+    en: {
+      appName: 'GrantGlide: ScholarQuest',
+      tagline: 'Intelligent Scholarship Matching & Document Readiness Platform',
+      navFind: '🎯 Match Scholarships',
+      navTrack: '📋 My Applications',
+      navCalculator: '🧮 Financial Aid Optimizer',
+      navWhatsApp: '📱 WhatsApp Alerts',
+      intakeTitle: 'Student Demographic & Academic Profile',
+      intakeSub: 'Enter your profile to evaluate against 30+ government and private scholarship criteria in real-time.',
+      btnDemoProfile: '✨ Load Hackathon Demo Profile (Telangana BC Female, 8.5 GPA)',
+      btnEvaluate: 'Evaluate & Match Scholarships',
+      gender: 'Gender',
+      caste: 'Caste / Social Category',
+      income: 'Annual Family Income (₹)',
+      state: 'State of Domicile',
+      degree: 'Degree / Course of Study',
+      gpa: 'Current GPA / CGPA',
+      resultsTitle: 'Qualifying Scholarship Feed',
+      eligibleCount: 'Eligible Scholarships Found',
+      daysLeft: 'Days Remaining',
+      checkReadiness: 'Check Document Readiness & Apply',
+      viewDetails: 'View Scheme Details',
+      conflictAlert: 'Regulatory Policy Conflict Detected',
+      financialDeficit: 'College Tuition Deficit',
+      optimalCombination: 'Optimal Non-Conflicting Combination',
+      themeStudio: 'Theme & Colors',
+      accentColor: 'Accent',
+      fontSize: 'Text Size',
+      sortBy: 'Sort By',
+      exportCsv: 'Export CSV'
+    },
+    hi: {
+      appName: 'ग्रांटग्लाइड: स्कॉलरक्वेस्ट',
+      tagline: 'बुद्धिमान छात्रवृत्ति मिलान और दस्तावेज़ तत्परता मंच',
+      navFind: '🎯 छात्रवृत्ति खोजें',
+      navTrack: '📋 मेरे आवेदन',
+      navCalculator: '🧮 वित्तीय सहायता कैलकुलेटर',
+      navWhatsApp: '📱 व्हाट्सएप अलर्ट',
+      intakeTitle: 'छात्र जनसांख्यिकीय एवं शैक्षणिक विवरण',
+      intakeSub: '30+ सरकारी और निजी छात्रवृत्तियों के लिए वास्तविक समय में अपनी पात्रता जांचें।',
+      btnDemoProfile: '✨ डेमो प्रोफाइल लोड करें (तेलंगाना बीसी छात्रा, 8.5 GPA)',
+      btnEvaluate: 'पात्रता का मूल्यांकन करें',
+      gender: 'लिंग',
+      caste: 'जाति / सामाजिक श्रेणी',
+      income: 'वार्षिक पारिवारिक आय (₹)',
+      state: 'मूल निवास राज्य',
+      degree: 'अध्ययन का पाठ्यक्रम',
+      gpa: 'वर्तमान GPA / CGPA',
+      resultsTitle: 'योग्य छात्रवृत्ति सूची',
+      eligibleCount: 'योग्य छात्रवृत्तियां मिलीं',
+      daysLeft: 'दिन शेष',
+      checkReadiness: 'दस्तावेज़ तत्परता जांचें',
+      viewDetails: 'विवरण देखें',
+      conflictAlert: 'नीतिगत टकराव का पता चला',
+      financialDeficit: 'कॉलेज शुल्क घाटा',
+      optimalCombination: 'इष्टतम संयोजन'
+    },
+    te: {
+      appName: 'గ్రాంట్‌గ్లైడ్: స్కాలర్‌క్వెస్ట్',
+      tagline: 'స్కాలర్‌షిప్ మ్యాచింగ్ మరియు డాక్యుమెంట్ రెడీనెస్ ప్లాట్‌ఫామ్',
+      navFind: '🎯 స్కాలర్‌షిప్‌లు',
+      navTrack: '📋 నా దరఖాస్తులు',
+      navCalculator: '🧮 ఫైనాన్షియల్ ఎయిడ్ కాలిక్యులేటర్',
+      navWhatsApp: '📱 వాట్సాప్ అలర్ట్స్',
+      intakeTitle: 'విద్యార్థి వివరాల నమోదు',
+      intakeSub: '30+ ప్రభుత్వ మరియు ప్రైవేట్ స్కాలర్‌షిప్‌ల అర్హతలను తక్షణమే సరిచూసుకోండి.',
+      btnDemoProfile: '✨ డెమో ప్రొఫైల్ లోడ్ చేయండి (తెలంగాణ BC విద్యార్థిని, 8.5 GPA)',
+      btnEvaluate: 'అర్హతలను పరిశీలించండి',
+      gender: 'లింగం',
+      caste: 'కులం / కేటగిరీ',
+      income: 'వార్షిక కుటుంబ ఆదాయం (₹)',
+      state: 'నివాస రాష్ట్రం',
+      degree: 'కోర్సు / డిగ్రీ',
+      gpa: 'ప్రస్తుత GPA / CGPA',
+      resultsTitle: 'మీకు సరిపడే స్కాలర్‌షిప్‌లు',
+      eligibleCount: 'అర్హత సాధించిన స్కాలర్‌షిప్‌లు',
+      daysLeft: 'రోజులు మిగిలి ఉన్నాయి',
+      checkReadiness: 'డాక్యుమెంట్ పరిశీలన & దరఖాస్తు',
+      viewDetails: 'పూర్తి వివరాలు',
+      conflictAlert: 'డ్యూయల్ స్కాలర్‌షిప్ నిబంధనల ఉల్లంఘన హెచ్చరిక',
+      financialDeficit: 'కాలేజీ ఫీజు లోటు',
+      optimalCombination: 'సరైన స్కాలర్‌షిప్ ప్యాకేజీ'
+    },
+    ta: {
+      appName: 'கிராண்ட் கிளைடு: ஸ்காலர் குவெஸ்ட்',
+      tagline: 'கல்வி உதவித்தொகை பொருத்துதல் மற்றும் ஆவண தயார்நிலை தளம்',
+      navFind: '🎯 உதவித்தொகை தேடல்',
+      navTrack: '📋 எனது விண்ணப்பங்கள்',
+      navCalculator: '🧮 நிதியுதவி கணக்கீட்டாளர்',
+      navWhatsApp: '📱 வாட்ஸ்அப் விழிப்பூட்டல்',
+      intakeTitle: 'மாணவர் விவரங்கள்',
+      intakeSub: '30+ அரசு மற்றும் தனியார் உதவித்தொகைகளுக்கான தகுதியை உடனே சரிபார்க்கவும்.',
+      btnDemoProfile: '✨ மாதிரி சுயவிவரத்தை ஏற்றவும் (தெலுங்கானா BC மாணவி, 8.5 GPA)',
+      btnEvaluate: 'தகுதியை மதிப்பீடு செய்யவும்',
+      gender: 'பாலினம்',
+      caste: 'பிரிவு / சாதி',
+      income: 'ஆண்டு வருமானம் (₹)',
+      state: 'இருப்பிட மாநிலம்',
+      degree: 'படிக்கும் படிப்பு',
+      gpa: 'தற்போதைய GPA',
+      resultsTitle: 'தகுதியான உதவித்தொகைகள்',
+      eligibleCount: 'பொருந்திய உதவித்தொகைகள்',
+      daysLeft: 'நாட்கள் மீதமுள்ளன',
+      checkReadiness: 'ஆவணங்களை சரிபார்க்கவும்',
+      viewDetails: 'விவரங்களை பார்க்கவும்',
+      conflictAlert: 'கொள்கை முரண்பாடு கண்டறியப்பட்டது',
+      financialDeficit: 'கல்லூரி கட்டண பற்றாக்குறை',
+      optimalCombination: 'சிறந்த சேர்க்கை'
+    },
+    mr: {
+      appName: 'ग्रँटग्लाइड: स्कॉलरक्वेस्ट',
+      tagline: 'शिष्यवृत्ती शोध आणि कागदपत्रे पडताळणी प्रणाली',
+      navFind: '🎯 शिष्यवृत्ती शोधा',
+      navTrack: '📋 माझे अर्ज',
+      navCalculator: '🧮 आर्थिक मदत कॅल्क्युलेटर',
+      navWhatsApp: '📱 व्हॉट्सअ‍ॅप अलर्ट',
+      intakeTitle: 'विद्यार्थी माहिती नोंदणी',
+      intakeSub: '३०+ सरकारी आणि खाजगी शिष्यवृत्तींसाठी पात्रता तपासा.',
+      btnDemoProfile: '✨ डेमो प्रोफाइल लोड करा (तेलंगणा BC विद्यार्थिनी, 8.5 GPA)',
+      btnEvaluate: 'पात्रता तपासा',
+      gender: 'लिंग',
+      caste: 'जात / प्रवर्ग',
+      income: 'वार्षिक कौटुंबिक उत्पन्न (₹)',
+      state: 'मूळ राज्य',
+      degree: 'अभ्यासक्रम',
+      gpa: 'सध्याचा GPA',
+      resultsTitle: 'पात्र शिष्यवृत्ती',
+      eligibleCount: 'पात्र ठरलेल्या शिष्यवृत्ती',
+      daysLeft: 'दिवस शिल्लक',
+      checkReadiness: 'कागदपत्रे तपासा',
+      viewDetails: 'तपशील पहा',
+      conflictAlert: 'नियम उल्लंघन सूचना',
+      financialDeficit: 'महाविद्यालयीन शुल्क तूट',
+      optimalCombination: 'योग्य संयोजन'
+    }
+  },
+
+  setLanguage(lang) {
+    if (this.translations[lang]) {
+      this.currentLang = lang;
+      document.dispatchEvent(new CustomEvent('languageChanged', { detail: lang }));
+    }
+  },
+
+  t(key) {
+    const langObj = this.translations[this.currentLang] || this.translations.en;
+    return langObj[key] || this.translations.en[key] || key;
+  }
+};
